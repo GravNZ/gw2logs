@@ -5,9 +5,43 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261208-073044-2eew",
+      "title": "Grav Tank",
+      "commanders": [
+        "Grav Tank"
+      ],
+      "guild": {
+        "id": "4291B70C-B528-4F4E-999D-AD3C2A6882E1",
+        "name": "Ehmry Bay Stock Exchange",
+        "tag": "EBAY"
+      },
+      "dateStart": "2026-12-07T18:30:44.000Z",
+      "dateEnd": "2026-12-07T19:40:23.751Z",
+      "dateLabel": "08/12/2026, 07:30:44 - 08/12/2026, 08:40:23",
+      "url": "https://GravNZ.github.io/gw2logs/?report=20261208-073044-2eew",
+      "publishedBy": "GravNZ",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 6,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 4,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 36
+      }
+    },
     {
       "id": "20261201-073610-0zz6",
       "title": "Grav Tank",
